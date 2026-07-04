@@ -60,18 +60,6 @@ Soy un desarrollador apasionado por la intersección entre el software tradicion
 
 ---
 
-### 🏆 Proyectos destacados
-
-| Proyecto | Descripción | Tecnologías |
-|----------|-------------|-------------|
-| [Mini-Framework Deep Learning](https://github.com/Gilberto-Galan/Mini-Framework-Deep-Learning-T-Tensor) | Framework propio con Autograd dinámico y soporte nativo para GPU | C++, CUDA, Python |
-| [Chat-RAG](https://github.com/Gilberto-Galan/Chat-RAG) | Sistema RAG local para interacción con PDFs, sin APIs externas | Python, LangChain, PyTorch |
-| [Fraud Detection MLOps](https://github.com/Gilberto-Galan/fraud-detection-mlops) | Pipeline completo de detección de fraudes con seguimiento de modelos | Python, MLflow, Docker |
-| [Mini HTTP Server](https://github.com/Gilberto-Galan/Mini-Server-HTTP) | Servidor HTTP desde cero usando sockets Unix y protocolo HTTP/1.1 | C, C++ |
-| [Sistema de Tickets](https://github.com/Gilberto-Galan/Sistema-de-Tickets-con-Django) | App de soporte técnico con autenticación, prioridades y adjuntos | Python, Django, SQLite |
-
----
-
 ### 📫 Contacto
 
 <div align="center">
