@@ -20,7 +20,7 @@ Soy un desarrollador apasionado por la intersección entre el software tradicion
 
 - 🤖 **Enfoque actual:** Deep Learning, LLMs, SML y Arquitecturas de Transformadores.
 - ⚡ **Nivel bajo:** Optimizando cómputo con **CUDA**, C/C++ y Rust.
-- 🛠️ **Fullstack:** Experiencia en la creación de soluciones robustas con Python y JavaScript.
+- 🛠️ **Fullstack:** Experiencia en la creación de soluciones robustas con Python, JavaScript, C# .NET y TypeScript.
 - 🌱 **Aprendiendo:** Optimización de inferencia en LLMs y deployment a producción con MLOps.
 
 ---
